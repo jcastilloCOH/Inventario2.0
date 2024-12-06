@@ -22,8 +22,8 @@ $excel = PHPExcel_IOFactory::load('./Custodio.xlsx');
 $excel->SetActiveSheetIndex(0);
 
 // Establecer valores en las celdas
-$excel->getActiveSheet()->setCellValue('B12', utf8_decode("'".$asignaciones[0]['codigoEmpleado']));
-$excel->getActiveSheet()->setCellValue('E12',utf8_decode($asignaciones[0]['Asignado']));
+$excel->getActiveSheet()->setCellValue('B12', ("'".$asignaciones[0]['codigoEmpleado']));
+$excel->getActiveSheet()->setCellValue('E12',($asignaciones[0]['Asignado']));
 $excel->getActiveSheet()->setCellValue('H12',$asignaciones[0]['fechaAsignacion']);
 $excel->getActiveSheet()->setCellValue('B16',utf8_decode($asignaciones[0]['ingreso']));
 $excel->getActiveSheet()->setCellValue('E16',$asignaciones[0]['cargo']);

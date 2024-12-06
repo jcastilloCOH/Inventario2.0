@@ -38,7 +38,7 @@
         function Footer() {
             $this->SetFont('Arial','',9);
 			$this->SetXY(10,250);
-			$this->MultiCell(250,75,'Administrador');
+			$this->MultiCell(250,75,'Douglas Palma - Oficial de Tecnologia');
 			
 			$this->SetFont('Arial','B',10);
 			$this->SetXY(10,245);
