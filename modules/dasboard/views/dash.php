@@ -23,7 +23,7 @@
                         </div>
 
                         <div class="card-body">
-                            <h5 class="card-title">Cantidad de líneas</h5>
+                            <h5 class="card-title">Cantidad de Repuestos</h5>
 
                             <div class="d-flex align-items-center">
                                 <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
@@ -59,7 +59,7 @@
                         </div>
 
                         <div class="card-body">
-                            <h5 class="card-title">Cantidad de equipos </h5>
+                            <h5 class="card-title">Cantidad de Maquinas </h5>
 
                             <div class="d-flex align-items-center">
                                 <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
@@ -96,7 +96,7 @@
                         </div>
 
                         <div class="card-body">
-                            <h5 class="card-title">Kits de agroinsumos</h5>
+                            <h5 class="card-title">Cantidad de Mantenimientos</h5>
 
                             <div class="d-flex align-items-center">
                                 <div class="card-icon rounded-circle d-flex align-items-center justify-content-center">
@@ -120,15 +120,15 @@
                 <div class="col-lg-12">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title">Reporte previo auditoria</h5>
+                            <h5 class="card-title">Reporte de mantenimientos</h5>
 
                             <!-- Bar Chart -->
                             <div class="col-md-12">
                                 <div class="form-floating floating-select2">
                                     <select class="form-select" id="project" name="project" aria-label="State">
-                                        <option selected value="-1">Selecciona un proyecto</option>
+                                        <option selected value="-1">Selecciona una planta</option>
                                     </select>
-                                    <label for="floatingSelect">Proyecto:</label>
+                                    <label for="floatingSelect">Planta:</label>
                                 </div>
                                 <div class="d-grid gap-2 mt-3">
                                 <button id="btnReport" type="button" class="btn btn-primary" disabled>Descargar reporte</button>
@@ -142,7 +142,7 @@
                 <div class="col-lg-6">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title">Equipos por categoría</h5>
+                            <h5 class="card-title">Maquinas por planta</h5>
 
                             <!-- Bar Chart -->
                             <div id="barChart"></div>
@@ -159,7 +159,7 @@
                 <div class="col-lg-6">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title">Equipos por proyecto</h5>
+                            <h5 class="card-title">Repuestos usados</h5>
 
                             <!-- Donut Chart -->
                             <div id="donutChart"></div>

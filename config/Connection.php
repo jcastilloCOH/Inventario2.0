@@ -4,8 +4,8 @@
             try {
                 // recio
                 
-                $serverName = "simfcoh.cqx4pv8jnvji.us-east-2.rds.amazonaws.com";
-                $database = "DBSIMFCOH_PRB"; 
+                $serverName = "(localdb)\DOUGLAS";
+                $database = "ElectronicasDB"; 
                 $user = 'dpalma';
                 $password = 'dpalma2729';
                 $port ="1443";

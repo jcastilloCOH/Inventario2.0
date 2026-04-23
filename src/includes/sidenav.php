@@ -16,21 +16,21 @@
         </a>
       </li>
       <li class="nav-item">
-        <a class="nav-link collapsed" href="?module=equipo">
+        <a class="nav-link collapsed" href="?module=mantenimientos">
           <i class="bi bi-laptop"></i>
-          <span>Equipo</span>
+          <span>Matenimiento</span>
         </a>
       </li><!-- End Profile Page Nav -->
       <li class="nav-item">
-        <a class="nav-link collapsed" href="?module=lineaClaro">
+        <a class="nav-link collapsed" href="?module=maquinas">
           <i class="bi bi-phone"></i>
-          <span>Lineas Moviles</span>
+          <span>Maquinas</span>
         </a>
       </li><!-- End Profile Page Nav -->
       <li class="nav-item">
-        <a class="nav-link collapsed" href="?module=kit">
+        <a class="nav-link collapsed" href="?module=repuestos">
           <i class="bi bi-palette2"></i>
-          <span>Kit Agronomo</span>
+          <span>Repuestos</span>
         </a>
       </li><!-- End Profile Page Nav -->
       <li class="nav-item" hidden>

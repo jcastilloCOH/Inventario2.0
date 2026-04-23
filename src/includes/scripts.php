@@ -19,7 +19,7 @@ mar -->
 <script src="./assets/vendor/tinymce/tinymce.min.js"></script>
 <script src="./assets/vendor/php-email-form/validate.js"></script>
 
-
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
 
 <!-- DataTables -->
 <script src="./assets/vendor/datatables.net/js/jquery.dataTables.min.js"></script>
@@ -31,6 +31,7 @@ mar -->
 <script src="./assets/vendor/datatables.net-buttons/js/buttons.print.min.js"></script>
 <script src="./assets/vendor/datatables.net-select/js/dataTables.select.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.28/dist/sweetalert2.all.min.js"></script>
+
 
 <script>
   function capitalizeText(text) {
@@ -67,8 +68,6 @@ mar -->
 <!-- Template Main JS File -->
 <script src="./assets/js/main.js"></script>
 
-<!-- Select2 -->
-<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
 
 
 
@@ -77,56 +76,17 @@ mar -->
 echo '<script src="./modules/dasboard/js/dash.js"></script>';
 if (!empty($_GET['module'])) {
 
-  if ($_GET['module'] == 'listadoProductores') {
-    echo '<script src="./modules/productores/js/listaProductor.js"></script>';
+
+   if ($_GET['module'] == 'repuestos') {
+    echo '<script src="./modules/Electronicas/Repuestos/js/repuestos.js"></script>';
   }
-  if ($_GET['module'] == 'ejercicio') {
-    echo '<script src="./modules/ejercicio/js/ejercicio.js"></script>';
+     if ($_GET['module'] == 'maquinas') {
+    echo '<script src="./modules/Electronicas/Maquinas/js/maquinas.js"></script>';
   }
-  if ($_GET['module'] == 'r1') {
-    echo '<script src="./modules/Reportes/js/reporteGeneral.js"></script>';
-  }
-  if ($_GET['module'] == 'r2') {
-    echo '<script src="./modules/Reportes/js/reporteHistorico.js"></script>';
-  }
-  if ($_GET['module'] == 'r3') {
-    echo '<script src="./modules/Reportes/js/reporteTotalCategoriaEstado.js"></script>';
-  }
-  if ($_GET['module'] == 'r4') {
-    echo '<script src="./modules/Reportes/js/reporteAsignaciones.js"></script>';
-  }
-  if ($_GET['module'] == 'r5') {
-    echo '<script src="./modules/Reportes/js/reporteMantenimiento.js"></script>';
-  }
-  if ($_GET['module'] == 'equipo') {
-    echo '<script src="./modules/Equipo/Js/equipo.js"></script>';
+  if ($_GET['module'] == 'mantenimientos') {
+    echo '<script src="./modules/Electronicas/Mantenimientos/js/mantenimientos.js"></script>';
   }
 
-  if ($_GET['module'] == 'asignacion') {
-    echo '<script src="./modules/Asignaciones/js/asignacion.js"></script>';
-  }
-
-  if ($_GET['module'] == 'categorias') {
-    echo '<script src="./modules/Parametrizacion/categorias/js/categorias.js"></script>';
-  }
-  if ($_GET['module'] == 'usuario') {
-    echo '<script src="./modules/usuarios/js/usuario.js"></script>';
-  }
-  if ($_GET['module'] == 'lineaClaro') {
-    echo '<script src="./modules/Lineas/funciones/ingresarLinea.js"></script>';
-  }
-  if ($_GET['module'] == 'marcas') {
-    echo '<script src="./modules/Parametrizacion/marcas/js/marcas.js"></script>';
-  }
-  if ($_GET['module'] == 'modelos') {
-    echo '<script src="./modules/Parametrizacion/modelos/js/modelo.js"></script>';
-  }
-  if ($_GET['module'] == 'kit') {
-    echo '<script src="./modules/Kit/js/kit.js"></script>';
-  }
-  if ($_GET['module'] == 'dni') {
-    echo '<script src="./modules/identidades_temp/dni.js"></script>';
-  }
 } else {
   //echo '<script src="/modules/home/"></script>';
 }
