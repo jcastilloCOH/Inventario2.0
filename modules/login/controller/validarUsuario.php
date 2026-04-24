@@ -9,6 +9,7 @@ $contra=$_POST['password'];
 
 if( ($username == "msorto" && $contra == "proDuX10n_03") || 
     ($username == "dpalma" && $contra == "Hpo051!") || 
+    ($username == "jcastillo" && $contra == "mypas$123") || 
     ($username == "mramirez1" && $contra == "\$plan2024")) { // Escapa el signo $
     header("Location: ../../../inicio.php");
     exit(); // O die();
